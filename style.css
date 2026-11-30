@@ -13,3 +13,5 @@ dialog{padding:0;border:1px solid #bca77c66;border-radius:17px;background:#f7f0e
 .symbol-product .product-image-button img,.m-image.symbol-product img{width:110px;height:auto;max-height:110px}.symbol-product .product-image-button{inset:30px 15px}
 
 .product-title-row>div:first-child{min-width:0}.product-title-row h2{overflow-wrap:anywhere;font-size:clamp(21px,5vw,29px)}.price{flex-shrink:0}
+
+.voucher-product .product-image-button{inset:14px 18px;width:calc(100% - 36px)}.voucher-product .product-image-button img{width:100%;max-height:100%;filter:drop-shadow(3px 10px 7px #14080080)}.m-image.voucher-product{height:190px}.m-image.voucher-product img{width:94%;max-height:170px}

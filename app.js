@@ -58,7 +58,7 @@ function openItem(){
   const enough=state.ready&&state.balance>=product.price;
   let requestId=sessionStorage.getItem('pending-order-'+product.id);
   if(!requestId){requestId=crypto.randomUUID();sessionStorage.setItem('pending-order-'+product.id,requestId);}
-  const scene=element('div','m-image'),pic=new Image();pic.decoding="async";pic.src=product.img;pic.alt=product.name;scene.append(pic);if(product.symbol)scene.classList.add('symbol-product');
+  const scene=element('div','m-image'),pic=new Image();pic.decoding="async";pic.src=product.img;pic.alt=product.name;scene.append(pic);if(product.symbol)scene.classList.add('symbol-product');if(product.art==='voucher')scene.classList.add('voucher-product');
   modal.replaceChildren(closeButton(),scene,heading(product.name),element('p','m-desc',product.desc));
   if(state.demo)modal.append(element('p','m-desc','Демонстрационная покупка. Настоящие баллы не списываются.'));
   const rows=element('div','m-rows');rows.append(row('Стоимость',product.price),row('Ваш баланс',state.ready?state.balance:'—'));
@@ -96,6 +96,7 @@ function selectItem(index){
   item=ITEMS[index];
   const picture=$('#productPreview img');picture.src=item.img;picture.alt=item.name+' — '+item.price+' чечевичек';
   $('.product-scene').classList.toggle('symbol-product',!!item.symbol);
+  $('.product-scene').classList.toggle('voucher-product',item.art==='voucher');
   $('.category').textContent=item.kind==='reward'?'УЧЕБНЫЙ БОНУС':'СЛАДОСТИ';
   $('#openProduct').textContent='Купить за '+item.price;
   $('#productPreview').setAttribute('aria-label','Рассмотреть '+item.name);
@@ -107,7 +108,7 @@ function selectItem(index){
 }
 async function loadCatalog(){
   try{
-    const response=await fetch('catalog.json?v=7',{cache:'no-store'});
+    const response=await fetch('catalog.json?v=8',{cache:'no-store'});
     if(!response.ok)throw new Error();
     ITEMS=await response.json();
     if(!Array.isArray(ITEMS)||!ITEMS.length)throw new Error();

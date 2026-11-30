@@ -73,54 +73,54 @@
     "name": "Освобождение от письменного ДЗ",
     "short": "Письменное ДЗ",
     "price": 40,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/reward-written-homework-v1.webp",
     "desc": "Покажите чек учителю и согласуйте, к какому заданию применяется освобождение.",
     "detail": "По согласованию с учителем",
     "kind": "reward",
-    "symbol": true
+    "art": "voucher"
   },
   {
     "id": "oral-homework",
     "name": "Освобождение от устного ДЗ",
     "short": "Устное ДЗ",
     "price": 50,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/reward-oral-homework-v1.webp",
     "desc": "Покажите чек учителю и согласуйте, к какому заданию применяется освобождение.",
     "detail": "По согласованию с учителем",
     "kind": "reward",
-    "symbol": true
+    "art": "voucher"
   },
   {
     "id": "grade-plus-one",
     "name": "Плюс 1 балл к оценке",
     "short": "+1 к оценке",
     "price": 70,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/reward-grade-plus-one-v1.webp",
     "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
     "detail": "Применяет учитель",
     "kind": "reward",
-    "symbol": true
+    "art": "voucher"
   },
   {
     "id": "cancel-two",
     "name": "Отмена «2»",
     "short": "Отмена «2»",
     "price": 100,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/reward-cancel-two-v1.webp",
     "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
     "detail": "Применяет учитель",
     "kind": "reward",
-    "symbol": true
+    "art": "voucher"
   },
   {
     "id": "five-minute-five",
     "name": "«5» за пятиминутку",
     "short": "«5» за пятиминутку",
     "price": 200,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/reward-five-minute-five-v1.webp",
     "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
     "detail": "Применяет учитель",
     "kind": "reward",
-    "symbol": true
+    "art": "voucher"
   }
 ]
