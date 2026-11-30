@@ -108,7 +108,7 @@ function selectItem(index){
 }
 async function loadCatalog(){
   try{
-    const response=await fetch('catalog.json?v=8',{cache:'no-store'});
+    const response=await fetch('catalog.json?v=9',{cache:'no-store'});
     if(!response.ok)throw new Error();
     ITEMS=await response.json();
     if(!Array.isArray(ITEMS)||!ITEMS.length)throw new Error();

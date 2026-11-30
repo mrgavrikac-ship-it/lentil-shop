@@ -40,33 +40,30 @@
     "name": "KitKat",
     "short": "KitKat",
     "price": 20,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/kitkat-winter-v1.webp",
     "desc": "Шоколадный батончик KitKat.",
     "detail": "1 батончик",
-    "kind": "food",
-    "symbol": true
+    "kind": "food"
   },
   {
     "id": "laviva",
     "name": "Laviva",
     "short": "Laviva",
     "price": 20,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/laviva-winter-v1.webp",
     "desc": "Шоколадный батончик Laviva.",
     "detail": "1 батончик",
-    "kind": "food",
-    "symbol": true
+    "kind": "food"
   },
   {
     "id": "cubuk",
     "name": "Cubuk (соломка)",
     "short": "Cubuk",
     "price": 15,
-    "img": "assets/lentil-fast.webp",
+    "img": "assets/cubuk-winter-v1.webp",
     "desc": "Соломка Cubuk.",
     "detail": "1 упаковка",
-    "kind": "food",
-    "symbol": true
+    "kind": "food"
   },
   {
     "id": "written-homework",
