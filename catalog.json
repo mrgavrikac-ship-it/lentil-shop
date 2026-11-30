@@ -3,8 +3,8 @@
     "id": "dido-nut",
     "name": "DIDO Nut",
     "short": "Nut",
-    "price": 25,
-    "img": "assets/dido-fast.webp",
+    "price": 20,
+    "img": "assets/dido-nut-price20.webp",
     "desc": "Вафельный батончик с молочным шоколадом и фундуком.",
     "detail": "35 г · с фундуком"
   },
@@ -12,8 +12,8 @@
     "id": "dido-classic",
     "name": "DIDO",
     "short": "Классический",
-    "price": 25,
-    "img": "assets/dido-classic-fast.webp",
+    "price": 20,
+    "img": "assets/dido-classic-price20.webp",
     "desc": "Классический вафельный батончик в шоколаде.",
     "detail": "1 батончик"
   },
@@ -21,8 +21,8 @@
     "id": "dido-gold",
     "name": "DIDO Gold",
     "short": "Gold",
-    "price": 25,
-    "img": "assets/dido-gold-fast.webp",
+    "price": 20,
+    "img": "assets/dido-gold-price20.webp",
     "desc": "Вафельный батончик с молочной начинкой.",
     "detail": "1 батончик"
   },
@@ -30,9 +30,97 @@
     "id": "dido-trio",
     "name": "DIDO Trio Bitter",
     "short": "Trio Bitter",
-    "price": 25,
-    "img": "assets/dido-trio-fast.webp",
+    "price": 20,
+    "img": "assets/dido-trio-price20.webp",
     "desc": "Вафельный батончик DIDO Trio Bitter.",
     "detail": "1 батончик"
+  },
+  {
+    "id": "kitkat",
+    "name": "KitKat",
+    "short": "KitKat",
+    "price": 20,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Шоколадный батончик KitKat.",
+    "detail": "1 батончик",
+    "kind": "food",
+    "symbol": true
+  },
+  {
+    "id": "laviva",
+    "name": "Laviva",
+    "short": "Laviva",
+    "price": 20,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Шоколадный батончик Laviva.",
+    "detail": "1 батончик",
+    "kind": "food",
+    "symbol": true
+  },
+  {
+    "id": "cubuk",
+    "name": "Cubuk (соломка)",
+    "short": "Cubuk",
+    "price": 15,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Соломка Cubuk.",
+    "detail": "1 упаковка",
+    "kind": "food",
+    "symbol": true
+  },
+  {
+    "id": "written-homework",
+    "name": "Освобождение от письменного ДЗ",
+    "short": "Письменное ДЗ",
+    "price": 40,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Покажите чек учителю и согласуйте, к какому заданию применяется освобождение.",
+    "detail": "По согласованию с учителем",
+    "kind": "reward",
+    "symbol": true
+  },
+  {
+    "id": "oral-homework",
+    "name": "Освобождение от устного ДЗ",
+    "short": "Устное ДЗ",
+    "price": 50,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Покажите чек учителю и согласуйте, к какому заданию применяется освобождение.",
+    "detail": "По согласованию с учителем",
+    "kind": "reward",
+    "symbol": true
+  },
+  {
+    "id": "grade-plus-one",
+    "name": "Плюс 1 балл к оценке",
+    "short": "+1 к оценке",
+    "price": 70,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
+    "detail": "Применяет учитель",
+    "kind": "reward",
+    "symbol": true
+  },
+  {
+    "id": "cancel-two",
+    "name": "Отмена «2»",
+    "short": "Отмена «2»",
+    "price": 100,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
+    "detail": "Применяет учитель",
+    "kind": "reward",
+    "symbol": true
+  },
+  {
+    "id": "five-minute-five",
+    "name": "«5» за пятиминутку",
+    "short": "«5» за пятиминутку",
+    "price": 200,
+    "img": "assets/lentil-fast.webp",
+    "desc": "Покажите чек учителю. Не действует на контрольные, изложения и сочинения.",
+    "detail": "Применяет учитель",
+    "kind": "reward",
+    "symbol": true
   }
 ]

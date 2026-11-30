@@ -9,3 +9,7 @@ dialog{padding:0;border:1px solid #bca77c66;border-radius:17px;background:#f7f0e
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 
 @media(max-width:700px){.world{background-image:url("assets/forest-market-mobile.webp")}.product-scene,.m-image{background-image:url("assets/winter-counter-mobile.webp")}}
+
+.symbol-product .product-image-button img,.m-image.symbol-product img{width:110px;height:auto;max-height:110px}.symbol-product .product-image-button{inset:30px 15px}
+
+.product-title-row>div:first-child{min-width:0}.product-title-row h2{overflow-wrap:anywhere;font-size:clamp(21px,5vw,29px)}.price{flex-shrink:0}
